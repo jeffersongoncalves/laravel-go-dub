@@ -2,6 +2,10 @@
 
 # Laravel Go Dub
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-dub?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-dub/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-dub/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-dub/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-dub?style=flat-square)](LICENSE.md)
+
 Dub.co API client for [Laravel for Go](https://go.laravel.com): short links (create, list, info, update, delete, bulk create) and click analytics, by country and by device.
 
 Go port of [jeffersongoncalves/laravel-dub](https://github.com/jeffersongoncalves/laravel-dub). A 429 is a `*dub.RateLimitError` with `RetryAfter` from the `Retry-After` header (60 seconds when missing); any other refused call is a `*dub.APIError` (the body's `error.message` or `message`, the status and the whole body) instead of a `null`.
